@@ -3,6 +3,9 @@
 Complete storefront + admin dashboard for **STYLON OFFICIAL** — *Shop Smart. Live Stylish.*
 Built with **HTML5 + CSS3 + Vanilla JavaScript** (Bootstrap-compatible grid patterns), **Font Awesome 6**, and **SweetAlert2**. No build step required.
 
+<img width="1344" height="636" alt="image" src="https://github.com/user-attachments/assets/593867c2-84c1-45d4-9c68-7cee58d10c14" />
+
+
 ## Quick Start
 1. Open `index.html` in a browser — that's the storefront (works from `file://` or any static host).
 2. Open `admin.html` — the admin dashboard.
