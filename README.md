@@ -1,6 +1,6 @@
 # STYLON OFFICIAL (STO) — Premium E-Commerce Website
 
-Complete storefront + admin dashboard for **STYLON OFFICIAL** — *Shop Smart. Live Stylish.*
+This is a Complete storefront + admin dashboard for **STYLON OFFICIAL** — *Shop Smart. Live Stylish.*
 Built with **HTML5 + CSS3 + Vanilla JavaScript** (Bootstrap-compatible grid patterns), **Font Awesome 6**, and **SweetAlert2**. No build step required.
 
 <img width="1344" height="636" alt="image" src="https://github.com/user-attachments/assets/593867c2-84c1-45d4-9c68-7cee58d10c14" />
